@@ -1,18 +1,6 @@
 {
   "seen_ids": [
     {
-      "id": "greenhouse:affirm:7776437003",
-      "first_seen": "2026-09-18T16:58:13.924315+00:00"
-    },
-    {
-      "id": "greenhouse:gusto:8144242",
-      "first_seen": "2026-09-18T16:58:13.924315+00:00"
-    },
-    {
-      "id": "greenhouse:robinhood:8164459",
-      "first_seen": "2026-09-18T16:58:13.924315+00:00"
-    },
-    {
       "id": "greenhouse:coinbase:8017607",
       "first_seen": "2026-09-19T16:15:44.491588+00:00"
     },
@@ -381,6 +369,6 @@
       "first_seen": "2026-12-16T06:20:34.196704+00:00"
     }
   ],
-  "last_run": "2026-12-16T21:31:36.188457+00:00",
+  "last_run": "2026-12-17T18:13:34.016671+00:00",
   "_comment": "This file tracks job IDs already scored. Auto-managed by main.py."
 }
